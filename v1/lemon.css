@@ -1,0 +1,26 @@
+html[data-edition="lemon"] {
+  --ed-page:#f9f9f5;--ed-panel:#fff;--ed-ink:#131410;--ed-muted:#555650;
+  --ed-accent:#725900;--ed-action:#ffdf12;--ed-on-action:#0e0e0c;
+  --ed-soft:#fff6b8;--ed-line:#deded5;--ed-radius:7px;--ed-heading:'Arial Black','Segoe UI',sans-serif;
+}
+html[data-edition=lemon] #homePage {
+  & #homeContent>.valk-pattern-content{padding-top:0}
+  & .valk-feed-banner.mode-new{margin:0 -24px;width:calc(100% + 48px)!important;border-radius:0;border-bottom:2px solid #121212}
+  & .mode-new .fb-scrim-h{background:radial-gradient(circle,#1616071a .8px,transparent 1px) left/5px 5px,linear-gradient(112deg,#ffdf12,#fff57d 55%);clip-path:polygon(0 0,52% 0,42% 100%,0 100%)}
+  & .mode-new .fb-new-title{font-style:italic!important;text-transform:uppercase;letter-spacing:-.06em;line-height:1!important;transform:skew(-4deg);padding-left:4px}
+  & .mode-new .fb-new-copy{width:39%!important}
+  & .mode-new .fb-btn-watch,& .mode-new .fb-pill:first-child{background:#111!important;color:white!important}
+  & .mode-new .fb-btn,& .mode-new .fb-pill{border-radius:3px;transform:skew(-7deg);font-weight:750}
+  & .valk-poster-rating-badge{background:var(--ed-action)!important;color:#151511!important}
+}
+html[data-edition=lemon] #settingsPage.vx-settings{
+  & .valk-settings-titlebar{border-bottom:4px solid var(--ed-action)}
+  & .valk-settings-body>h2{font-style:italic;text-transform:uppercase}
+  & .valk-settings-nav-item.selected{background:#ffe229!important}
+}
+html[data-edition=lemon] #profilePage {
+  & .valk-profile-header{background:linear-gradient(113deg,#151515 62%,#ffe011 62%)}
+  & .valk-profile-name{font-style:italic;text-transform:uppercase}
+  & .valk-profile-stat{border-bottom:4px solid #ffdc10!important}
+}
+html[data-edition=lemon] #homePage .valk-feed-banner.mode-new button.fb-btn-watch{background:#121212!important;color:white!important}
