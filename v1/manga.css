@@ -1,0 +1,40 @@
+html[data-edition="manga"] {
+  --ed-page:#faf9f6;--ed-panel:#fff;--ed-ink:#151516;--ed-muted:#595553;
+  --ed-accent:#be1824;--ed-action:#de1727;--ed-on-action:white;
+  --ed-soft:#ffe6e4;--ed-line:#cfcac4;--ed-radius:4px;--ed-heading:'Arial Black','Segoe UI',sans-serif;
+}
+html[data-edition=manga] #homePage {
+  & .mode-new{border:2px solid #181818;box-shadow:4px 4px #181818}
+  & .mode-new .fb-scrim-h{background:linear-gradient(104deg,#fff 40%,transparent 68%)}
+  & .mode-new .fb-new-title{font-style:italic!important;letter-spacing:-.055em;line-height:1.04!important}
+  & .mode-new .fb-btn-watch{box-shadow:3px 3px #151515}
+  & .valk-poster-picture{outline:2px solid #171717;outline-offset:-2px}
+  & .valk-feed-toolbar{border-bottom:2px solid #141414}
+}
+@container edition-home (min-width:990px) {
+  html[data-edition=manga] #homeContent>.valk-pattern-content:not(.has-catalogue-section):has(>.mode-new:first-child:not([hidden],[style*="display: none"])):has(>.valk-feed-lead .valk-poster-card) {
+    display:grid!important;grid-template-columns:31% minmax(0,1fr);grid-auto-rows:max-content;column-gap:24px;
+    & > *{grid-column:1/-1;min-width:0}
+    & > .mode-new:first-child{grid-column:1;grid-row:1/3;height:100%!important;min-height:355px!important;width:100%!important;contain:size;background:#fff}
+    & > .valk-feed-toolbar{grid-column:2;grid-row:1}
+    & > .valk-feed-lead{grid-column:2;grid-row:2}
+    & .mode-new .fb-slide-art-bg{width:100%;height:78%;object-position:center 25%}
+    & .mode-new .fb-scrim-h{background:linear-gradient(0deg,#fff 24%,#ffffffed 36%,transparent 70%)}
+    & .mode-new .fb-new-copy{top:auto!important;bottom:23%!important;width:90%!important;left:5%!important}
+    & .mode-new .fb-new-title{font-size:clamp(23px,7cqw,40px)!important}
+    & .mode-new .fb-new-pills{margin-bottom:6px}
+    & .mode-new :is(.fb-new-detail,.fb-new-genres){display:none}
+    & .mode-new .fb-new-actions{bottom:6%!important}
+    & .mode-new .fb-dots{bottom:1px!important}
+  }
+}
+html[data-edition=manga] #settingsPage.vx-settings{
+  & .vx-fields,& .vx-settings-group{border:1.5px solid #222;box-shadow:3px 3px #222}
+  & .valk-settings-body>h2{font-style:italic}
+  & .valk-settings-nav-item.selected{background:#191919!important;color:#fff!important;box-shadow:inset 4px 0 var(--ed-action)!important}
+}
+html[data-edition=manga] #profilePage{
+  & .valk-profile-header{background:radial-gradient(circle at 75% 62%,#d51c2b 0 11%,transparent 11.1%),repeating-linear-gradient(124deg,#222 0 2px,#151515 2px 6px)}
+  & :is(.valk-profile-stat,.valk-friends-pane,.valk-profile-panel){border:1.5px solid #181818!important;box-shadow:3px 3px #181818!important}
+  & .valk-profile-overview:not(.narrow) .valk-profile-bento{order:-1}
+}
