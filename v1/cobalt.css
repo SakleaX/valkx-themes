@@ -1,0 +1,35 @@
+html[data-edition="cobalt"] {
+  --ed-page:#eef5ff;--ed-panel:#fff;--ed-ink:#0c1d3d;--ed-muted:#4a6081;
+  --ed-accent:#0659d3;--ed-action:#0763eb;--ed-on-action:white;
+  --ed-soft:#e0edff;--ed-line:#cfdff3;--ed-radius:16px;--ed-heading:'Segoe UI',sans-serif;
+}
+html[data-edition=cobalt] #homePage {
+  --ed-height:clamp(330px,39vh,415px);
+  & .mode-new .fb-scrim-h{background:linear-gradient(90deg,#d6e9ff 3%,#e6f4ff 37%,transparent 78%)}
+  & .mode-new .fb-new-title{font:italic 700 clamp(26px,4cqw,45px)/1.04 Georgia,serif!important;letter-spacing:-.025em}
+  & .mode-new .fb-pill:first-child{background:var(--ed-action)!important;color:white!important}
+  & .mode-new .fb-new-copy,& .mode-new .fb-new-actions{left:max(6%,48px)!important}
+  & .mode-new .fb-new-copy{width:52%!important}
+  & .valk-feed-toolbar .valk-section-nav button.is-checked{color:var(--ed-accent)}
+}
+@container edition-home (min-width:880px) {
+  html[data-edition=cobalt] #homeContent>.valk-pattern-content:not(.has-catalogue-section):has(>.mode-new:first-child:not([hidden],[style*="display: none"])) {
+    display:grid!important;grid-template-columns:minmax(0,1fr) clamp(242px,24cqw,330px);grid-auto-rows:max-content;
+    & > *{grid-column:1/-1;min-width:0}
+    & > .mode-new:first-child{grid-column:1;grid-row:1;width:100%!important}
+    & > .ed-resume{grid-column:2;grid-row:1;display:flex;flex-direction:column;gap:10px;height:var(--ed-height);padding:19px;border-radius:18px;background:linear-gradient(155deg,#d8eaff,#c7e0ff);overflow:auto}
+    & .ed-resume strong{font-size:20px;letter-spacing:-.5px}
+    & .ed-resume button{flex:1;background:#ffffffde;text-align:left;min-height:54px;padding:8px 14px;color:var(--ed-ink);border-radius:12px;box-shadow:0 3px 8px #3159890d}
+    & .ed-resume button:hover{background:#fff;box-shadow:0 4px 14px #1669ea29}
+    & .ed-resume :is(span,small){display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    & .ed-resume span{font-size:15px;font-weight:650}
+    & .ed-resume small{color:var(--ed-muted);margin-top:3px}
+    & .ed-resume .ed-history{background:none;box-shadow:none;padding:0;color:var(--ed-accent);font-weight:650;flex:none;min-height:24px}
+  }
+}
+html[data-edition=cobalt] #settingsPage.vx-settings #settingsSidebar{background:#e2eeff}
+html[data-edition=cobalt] #profilePage{
+  & .valk-profile-header{background:linear-gradient(130deg,#005fcf,#6eb6ff)}
+  & .valk-profile-overview:not(.narrow) .valk-profile-bento{grid-template-columns:4fr 6fr}
+  & .valk-profile-collection-panel{order:-1}
+}
