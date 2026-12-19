@@ -1,0 +1,24 @@
+html[data-edition="cinema"] {
+  color-scheme:dark;--ed-page:#08090b;--ed-panel:#16171b;--ed-ink:#fffaf0;--ed-muted:#b8b8ba;
+  --ed-accent:#ffbb56;--ed-action:#ffb238;--ed-on-action:#1c1104;
+  --ed-soft:#34281c;--ed-line:#333338;--ed-radius:12px;--ed-heading:Georgia,serif;
+}
+html[data-edition=cinema] #homePage {
+  --ed-height:clamp(370px,54vh,660px);
+  & #homeContent>.valk-pattern-content{padding-top:0}
+  & .valk-feed-banner.mode-new{margin:0 -24px;width:calc(100% + 48px)!important;border-radius:0;background:#08090b}
+  & .mode-new .fb-scrim-h{background:linear-gradient(90deg,#08090b 0%,#08090bd9 22%,#08090b10 78%)}
+  & .mode-new .fb-scrim-v{background:linear-gradient(0deg,#08090b,transparent 44%)}
+  & .mode-new .fb-new-title{font-weight:700!important;font-size:clamp(32px,4.6cqw,74px)!important;letter-spacing:-.04em;text-wrap:balance}
+  & .mode-new .fb-new-copy{top:16%!important;width:56%!important}
+  & .mode-new .fb-btn-watch{background:#fff!important;color:#111!important;border-radius:30px}
+  & .mode-new .fb-btn-collect{border-radius:50%}
+  & .mode-new .fb-pill:first-child{color:#ffc86d;border-color:#ffc86d88}
+  & .valk-poster-card{box-shadow:none!important;border:none}
+}
+html[data-edition=cinema] #settingsPage.vx-settings :is(.valk-settings-btn,.valk-settings-nav-item){border-radius:24px!important}
+html[data-edition=cinema] #profilePage{
+  & .valk-profile-header{min-height:235px;background:radial-gradient(ellipse at 86% 30%,#804224,transparent 58%),#120f14}
+  & .valk-profile-panel{background:linear-gradient(150deg,#1d1d1f,#111214)!important}
+  & .valk-profile-overview:not(.narrow) .valk-profile-showcase{order:-1}
+}
